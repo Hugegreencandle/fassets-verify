@@ -10,7 +10,7 @@ bilingual (English / 日本語, auto-selected by browser locale) and shows a con
 ![FXRP proof-of-solvency status](https://hugegreencandle.github.io/fassets-verify/status.svg)
 *(live badge — regenerated every run from the real verdict)*
 
-A trustless, reproducible re-checker that re-derives whether **FXRP is fully solvent** from **raw Flare
+An independent, reproducible re-checker that re-derives whether **FXRP is fully solvent** from **raw Flare
 mainnet + XRP Ledger public data** — trusting no indexer, no dashboard, and no protocol self-report. It
 spans both chains an interoperable asset actually lives on: the wrapper accounting on **Flare**, the real
 reserves on **XRPL**. Read the ledgers yourself; verify the peg yourself.
